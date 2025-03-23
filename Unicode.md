@@ -11,3 +11,5 @@
 * [Writing Direction](https://unicode.org/glossary/#writing_direction). The direction or orientation of writing characters within lines of text in a writing system. Three directions are common in modern writing systems: left to right, right to left, and top to bottom.
 
 * [Writing System](https://unicode.org/glossary/#writing_system). A set of rules for using one or more scripts to write a particular language. Examples include the American English writing system, the British English writing system, the French writing system, and the Japanese writing system.
+
+* [Letter](https://unicode.org/glossary/#letter). (1) An element of an alphabet. In a broad sense, it includes elements of syllabaries and ideographs. (2) Informative property of characters that are used to write words.
