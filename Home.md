@@ -1,5 +1,7 @@
 # Holopedia
 
+[[photon]]
+
 [[Unicode]]
 
 Welcome to the holopedia wiki!
