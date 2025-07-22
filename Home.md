@@ -1,8 +1,16 @@
 # Holopedia
 
-[[photon]]
+## E/e
+* [[ellipse]]
 
-[[Unicode]]
+## L/l
+* [[lens]]
+
+## P/p
+* [[photon]]
+
+## U/u
+* [[Unicode]]
 
 Welcome to the holopedia wiki!
 
